@@ -35,3 +35,7 @@ output "ecs_service" {
 output "dashboard_url" {
   value = "https://${var.aws_region}.console.aws.amazon.com/cloudwatch/home?region=${var.aws_region}#dashboards/dashboard/${aws_cloudwatch_dashboard.main.dashboard_name}"
 }
+
+output "api_url" {
+  value = aws_apigatewayv2_api.main.api_endpoint
+}
