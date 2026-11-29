@@ -39,3 +39,7 @@ output "dashboard_url" {
 output "api_url" {
   value = aws_apigatewayv2_api.main.api_endpoint
 }
+
+output "web_dashboard_url" {
+  value = "http://${aws_s3_bucket_website_configuration.dashboard.website_endpoint}"
+}
